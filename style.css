@@ -1,0 +1,203 @@
+
+.parallex{
+    height: 100vh;
+    background-attachment: fixed;
+    background-image: url(https://images2.alphacoders.com/134/thumb-1920-1344844.png);
+   
+    background-size: cover;
+   background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+
+}
+.parallex img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+.parallex img#rocket-right{
+    transform: translateX(-300);
+}
+
+button {
+  align-items: center;
+  background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #ffffff;
+  display: flex;
+  font-size: 18px;
+  justify-content: center;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 3px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:active,
+button:hover {
+  outline: 0;
+}
+
+button span {
+  background-color: rgb(5, 6, 45);
+  padding: 16px 24px;
+  border-radius: 6px;
+  width: 100%;
+  height: 100%;
+  transition: 300ms;
+}
+
+button:hover span {
+  background: none;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+
+
+.rocket{
+    position:absolute;
+    width:250px;
+
+    right:100px;
+    bottom:50px;
+
+    z-index:5;
+    transition:transform .1s linear;
+}
+
+.content{
+    color:white;
+    text-align:center;
+    z-index:10;
+}
+
+.rocket{
+    position:absolute;
+    width:250px;
+
+    right:100px;
+    bottom:50px;
+
+    z-index:5;
+    transition:transform .1s linear;
+}
+
+.content{
+    color:white;
+    text-align:center;
+    z-index:10;
+}
+
+
+.parallax1,
+.parallax2,
+.parallax3,
+.parallax4
+
+{
+    height:150vh;
+    background-attachment:fixed;
+    background-position:center;
+    background-size:cover;
+}
+.parallax5{
+    height:200vh;
+    background-attachment:fixed;
+    background-position:center;
+    background-size:cover;
+
+}
+
+.parallax1{
+  background-image:url(https://c4.wallpaperflare.com/wallpaper/587/387/735/astronaut-planet-space-space-art-wallpaper-preview.jpg) ;
+}
+
+.parallax2{
+    background-image:url(https://i.pinimg.com/736x/20/3e/17/203e17ac6d1ca708bc4ef88f4c6f0446.jpg);
+}
+
+.parallax3{
+    background-image:url(https://imgs.search.brave.com/JSXAOQZzVsmC9Ox16DDTD6YIgJ2_XisADTT8sVxodtw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzIwLzEwLzY3/LzM2MF9GXzYyMDEw/NjcxOV9iVzVVZUdu/S1Q1eEFmaXVLUlFQ/Vk51ZjVEc1pTbVB0/cC5qcGc);
+}
+
+.parallax4{
+    background-image:url(https://imgs.search.brave.com/2mzvT725Pe6N4u0M6oeL1QqVwf_e25eEU7WOitIyMx0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/d2FsbHBhcGVyc2Fm/YXJpLmNvbS82MC82/My9xVHMwNFguanBn);
+}
+.parallax5{
+     background-image:url(https://i.pinimg.com/736x/c7/53/54/c7535465714dc8a6e52d9880eafaebe0.jpg) ;
+position: relative;
+}
+
+
+.parallax5::before{
+    content:"";
+    position:absolute;
+    inset:0;
+   
+}
+
+.parallax5 .content{
+    position:relative;
+    z-index:2;
+}
+.content{
+    text-align: center;
+    color: aliceblue;
+    background:rgba(red, green, blue, alpha);
+    padding: 30px;
+    border-radius: 10px;
+}
+ h1{
+    text-align: center;
+     font-family: "Michroma", sans-serif;
+    font-size: 80px;
+    font-weight: 600;
+    margin-top: 100px;
+    font-style: normal;
+
+ }
+
+ h2{
+    font-family: "Cinzel", serif;
+    font-size: 50px;
+    font-weight:200 ;
+ }
+ .mainp{
+    font-family: "Cinzel", serif;
+    font-size: x-large;
+ }
+
+.header1{
+    font-size: 60px;
+    font-family:"Michroma", sans-serif ;
+    font-weight: bold;
+
+}
+.para{
+    font-family: "Merriweather", serif;
+    font-size: 30px;
+}
+h3{
+    font-family:"Michroma", sans-serif ;
+    font-size:40px ;
+    font-weight: 200;
+}
+
+h5{
+    font-size: x-large;
+    font-family: 'Courier New', Courier, monospace;
+}
